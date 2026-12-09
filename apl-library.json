@@ -1,20 +1,20 @@
 {
-  "name": "hr_platform_sdk",
-  "package": "hr-platform-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة hr_platform_sdk — مكتبة hr_platform للغة APL للغة APL",
-  "description": "مكتبة hr_platform للغة APL. كلمات عربية للغة APL تلف حزمة hr_platform.",
-  "entry": "hr_platform_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hr-platform-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hr_platform_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hr_platform_sdk"
+ "name": "hr_platform_sdk",
+ "package": "hr-platform-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة hr_platform_sdk للغة APL",
+ "description": "مكتبة hr_platform للغة APL. كلمات عربية للغة APL تلف حزمة hr_platform.",
+ "entry": "hr_platform_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hr-platform-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hr_platform_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hr_platform_sdk"
 }
