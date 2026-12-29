@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة hr_platform_sdk للغة APL
 
 مكتبة hr_platform للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hr_platform`.
